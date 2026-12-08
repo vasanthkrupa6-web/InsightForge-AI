@@ -1,0 +1,9 @@
+# InsightForge AI
+
+## Project Vision
+
+InsightForge AI is an AI-powered Data Science Assistant designed to simplify the complete data analysis workflow. It enables users to upload structured datasets, automatically analyze the data, generate visualizations, build machine learning models, explain predictions, and provide actionable insights through an intuitive interface.
+
+The goal of InsightForge AI is to reduce the time spent on repetitive data science tasks while helping users make informed, data-driven decisions. Rather than replacing data scientists, the platform acts as an intelligent assistant that automates routine work and allows users to focus on problem-solving, critical thinking, and business strategy.
+
+The platform is designed for students, data analysts, researchers, and businesses that want to extract valuable insights from data without writing large amounts of code.

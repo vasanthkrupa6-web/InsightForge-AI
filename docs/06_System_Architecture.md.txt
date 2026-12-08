@@ -1,0 +1,64 @@
+# System Architecture
+
+InsightForge AI follows a modular client-server architecture designed to separate responsibilities between the user interface, backend services, machine learning engine, AI engine, and data storage.
+
+## Components
+
+### Frontend
+- React
+- Tailwind CSS
+- Plotly
+
+Responsible for:
+- User Interface
+- Dashboard
+- File Upload
+- Charts
+- AI Chat
+
+### Backend
+- FastAPI
+
+Responsible for:
+- API handling
+- Authentication
+- Business logic
+- Request management
+
+### Data Engine
+Responsible for:
+- Data preprocessing
+- Missing value detection
+- Duplicate removal
+- Outlier detection
+- Statistical analysis
+
+### Machine Learning Engine
+Responsible for:
+- Automatic model selection
+- Model training
+- Model evaluation
+- Prediction generation
+
+### AI Engine
+Responsible for:
+- Natural language insights
+- Dataset explanation
+- Business recommendations
+- Conversational interface
+
+### Database
+PostgreSQL
+
+Stores:
+- Users
+- Projects
+- Dataset metadata
+- Reports
+
+### Report Generator
+Responsible for:
+- PDF generation
+- Executive summaries
+- Charts
+- AI-generated insights

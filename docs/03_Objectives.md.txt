@@ -1,0 +1,16 @@
+# Objectives
+
+## Primary Objective
+
+To develop an AI-powered Data Science Assistant that simplifies the complete data analysis workflow by automating data preprocessing, exploratory data analysis, machine learning, explainable AI, and report generation through a single intelligent platform.
+
+## Secondary Objectives
+
+- Allow users to upload and analyze structured datasets with minimal technical knowledge.
+- Automatically detect data quality issues such as missing values, duplicates, and outliers.
+- Generate meaningful visualizations and statistical summaries.
+- Recommend and train suitable machine learning models automatically.
+- Explain AI predictions using explainable AI techniques.
+- Generate business-oriented insights and recommendations.
+- Enable users to interact with datasets using natural language.
+- Produce professional reports that summarize findings and predictions.

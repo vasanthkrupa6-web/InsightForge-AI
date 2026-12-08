@@ -1,0 +1,9 @@
+# Problem Statement
+
+Modern organizations generate vast amounts of structured data every day. However, extracting meaningful insights from this data requires multiple tools, technical expertise, and significant time spent on data cleaning, visualization, model selection, and interpretation.
+
+Students, analysts, researchers, and small businesses often struggle because existing data science workflows are complex and require programming knowledge. They spend considerable time performing repetitive tasks instead of focusing on solving real business problems.
+
+There is a need for an intelligent platform that automates repetitive data science tasks while maintaining transparency and explainability. Such a platform should enable users to upload datasets, receive automated insights, build machine learning models, understand predictions, and generate reports through an intuitive interface.
+
+InsightForge AI addresses this challenge by providing an AI-powered data science assistant that simplifies the complete analytics workflow, allowing users to make faster and more informed decisions.

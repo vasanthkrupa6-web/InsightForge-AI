@@ -1,0 +1,62 @@
+# Features
+
+## 1. Secure User Authentication
+- User registration and login
+- JWT-based authentication
+- Password reset functionality
+
+## 2. Dataset Management
+- Upload CSV and Excel datasets
+- Preview uploaded data
+- Store dataset history
+- Delete uploaded datasets
+
+## 3. Data Health Check
+- Missing value detection
+- Duplicate detection
+- Outlier identification
+- Data type validation
+- Data Quality Score
+
+## 4. Automated Exploratory Data Analysis (EDA)
+- Statistical summary
+- Correlation analysis
+- Histograms
+- Box plots
+- Scatter plots
+- Heatmaps
+
+## 5. AI Insight Generator
+- Automatic trend detection
+- Pattern discovery
+- Correlation explanation
+- Natural language summaries
+
+## 6. Machine Learning Assistant
+- Automatic problem type detection
+- Model recommendation
+- Model training
+- Model comparison
+- Performance evaluation
+
+## 7. Explainable AI
+- Feature importance
+- SHAP-based explanations
+- Prediction confidence
+
+## 8. AI Chat Assistant
+- Ask questions about the dataset
+- Explain visualizations
+- Answer business-related queries
+
+## 9. Business Recommendation Engine
+- Actionable recommendations
+- Opportunity identification
+- Risk detection
+
+## 10. Report Generator
+- Executive summary
+- Charts
+- Model performance
+- AI insights
+- Downloadable PDF report

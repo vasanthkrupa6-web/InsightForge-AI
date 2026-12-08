@@ -1,0 +1,62 @@
+# User Flow
+
+## Step 1: User Login
+- User signs in or creates an account.
+
+↓
+
+## Step 2: Dashboard
+- Welcome message
+- Upload Dataset button
+- View Previous Projects
+
+↓
+
+## Step 3: Upload Dataset
+- Upload CSV or Excel file
+- Dataset validation
+- Preview uploaded data
+
+↓
+
+## Step 4: Data Health Check
+- Missing values
+- Duplicates
+- Outliers
+- Data Quality Score
+
+↓
+
+## Step 5: AI Analysis
+- Generate visualizations
+- Statistical summaries
+- Pattern detection
+- AI-generated insights
+
+↓
+
+## Step 6: Machine Learning
+- Detect problem type
+- Train multiple models
+- Compare model performance
+- Select best model
+
+↓
+
+## Step 7: Explain AI
+- Feature importance
+- SHAP explanations
+- Prediction confidence
+
+↓
+
+## Step 8: Chat with Dataset
+- Ask questions
+- Get AI explanations
+- Receive business recommendations
+
+↓
+
+## Step 9: Export Report
+- Download PDF
+- Save project

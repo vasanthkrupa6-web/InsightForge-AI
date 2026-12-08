@@ -1,0 +1,41 @@
+# Tech Stack
+
+## Frontend
+- React.js
+- Tailwind CSS
+- Plotly.js
+
+## Backend
+- FastAPI
+- Uvicorn
+
+## Data Science
+- Pandas
+- NumPy
+- Scikit-learn
+
+## Visualization
+- Plotly
+- Matplotlib
+
+## AI
+- OpenAI API / Local LLM (Future)
+- SHAP (Explainable AI)
+
+## Database
+- PostgreSQL
+
+## Authentication
+- JWT
+- Passlib
+
+## Report Generation
+- ReportLab
+
+## Version Control
+- Git
+- GitHub
+
+## Development Tools
+- VS Code
+- Postman

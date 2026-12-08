@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InsightForge AI | Data Intelligence</title>
+    <meta name="description" content="Explore, analyze, and understand your data with InsightForge AI.">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <a href="#" class="brand">
+                <div class="brand-icon">✦</div>
+                <div>
+                    <span class="brand-name">InsightForge</span>
+                    <span class="brand-ai">AI PLATFORM</span>
+                </div>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="navigation">
+                <a href="#overview" class="nav-link active">
+                    <span class="nav-icon">◈</span> Overview
+                </a>
+                <a href="#upload-section" class="nav-link">
+                    <span class="nav-icon">↥</span> Upload Dataset
+                </a>
+                <a href="#insights" class="nav-link">
+                    <span class="nav-icon">◉</span> Data Insights
+                </a>
+                <a href="#quality-section" class="nav-link">
+                    <span class="nav-icon">◇</span> Data Quality
+                </a>
+                <a href="#preview-section" class="nav-link">
+                    <span class="nav-icon">▤</span> Data Explorer
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-glow"></div>
+                <div class="mini-sparkle">✧</div>
+                <h3>Your data, reimagined.</h3>
+                <p>Turn raw information into meaningful discoveries.</p>
+                <span class="version-label">INSIGHTFORGE v1.0</span>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="overview">
+
+            <header class="topbar">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Data Intelligence</strong>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="system-status">
+                        <span class="status-dot"></span>
+                        AI ENGINE READY
+                    </span>
+                    <div class="avatar">IF</div>
+                </div>
+            </header>
+
+            <section class="welcome-section">
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-star">✦</span>
+                        YOUR PERSONAL DATA SCIENCE ASSISTANT
+                    </div>
+                    <h1>Discover the story<br>hidden inside <span>your data.</span></h1>
+                    <p class="welcome-description">
+                        Upload your dataset. Uncover patterns. Make smarter decisions.
+                        Your data journey starts here.
+                    </p>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+                    <div class="hero-core">✦</div>
+                    <span class="floating-symbol symbol-one">✧</span>
+                    <span class="floating-symbol symbol-two">◈</span>
+                    <span class="floating-symbol symbol-three">✳</span>
+                </div>
+            </section>
+
+            <!-- UPLOAD -->
+            <section class="upload-panel panel" id="upload-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">START ANALYZING</span>
+                        <h2>Bring your data to life</h2>
+                    </div>
+                    <span class="file-support">CSV · XLSX</span>
+                </div>
+
+                <div class="upload-zone" id="drop-zone">
+                    <input
+                        type="file"
+                        id="file-input"
+                        accept=".csv,.xlsx"
+                        hidden
+                    >
+
+                    <div class="upload-icon-wrap">
+                        <span class="upload-icon">↑</span>
+                    </div>
+
+                    <h3>Drop your dataset here</h3>
+                    <p>or choose a file from your computer</p>
+
+                    <button type="button" class="choose-file-btn" id="choose-file-btn">
+                        <span>＋</span> Choose Dataset
+                    </button>
+
+                    <p class="file-hint">Supported formats: CSV and Excel (.xlsx)</p>
+                    <p class="selected-file" id="selected-file">No dataset selected yet</p>
+                </div>
+
+                <div class="upload-actions">
+                    <span class="upload-note">
+                        <span class="lock-icon">◇</span>
+                        Analyze your dataset with your local backend
+                    </span>
+                    <button type="button" id="analyze-btn" class="analyze-btn" disabled>
+                        <span>✦</span> Analyze Dataset <span>→</span>
+                    </button>
+                </div>
+
+                <div id="upload-status" class="upload-status" role="status" aria-live="polite"></div>
+            </section>
+
+            <!-- KPI CARDS -->
+            <section class="analytics-section" id="insights">
+                <div class="section-heading analytics-heading">
+                    <div>
+                        <span class="section-kicker">YOUR DATA AT A GLANCE</span>
+                        <h2>Analytics overview</h2>
+                    </div>
+                    <span class="live-badge"><span></span> LIVE RESULTS</span>
+                </div>
+
+                <div class="kpi-grid">
+                    <article class="kpi-card kpi-purple">
+                        <div class="kpi-top">
+                            <span class="kpi-label">TOTAL ROWS</span>
+                            <span class="kpi-icon">▤</span>
+                        </div>
+                        <div class="kpi-value" id="rows-value">—</div>
+                        <div class="kpi-footer">Records in your dataset</div>
+                        <div class="kpi-decoration"></div>
+                    </article>
+
+                    <article class="kpi-card kpi-blue">
+                        <div class="kpi-top">
+                            <span class="kpi-label">TOTAL COLUMNS</span>
+                            <span class="kpi-icon">▦</span>
+                        </div>
+                        <div class="kpi-value" id="columns-value">—</div>
+                        <div class="kpi-footer">Features available to explore</div>
+                        <div class="kpi-decoration"></div>
+                    </article>
+
+                    <article class="kpi-card kpi-pink">
+                        <div class="kpi-top">
+                            <span class="kpi-label">MISSING VALUES</span>
+                            <span class="kpi-icon">⌁</span>
+                        </div>
+                        <div class="kpi-value" id="missing-value">—</div>
+                        <div class="kpi-footer" id="missing-footer">Incomplete data cells</div>
+                        <div class="kpi-decoration"></div>
+                    </article>
+
+                    <article class="kpi-card kpi-orange">
+                        <div class="kpi-top">
+                            <span class="kpi-label">DUPLICATE ROWS</span>
+                            <span class="kpi-icon">⧉</span>
+                        </div>
+                        <div class="kpi-value" id="duplicates-value">—</div>
+                        <div class="kpi-footer">Repeated records detected</div>
+                        <div class="kpi-decoration"></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- QUALITY + MISSING VALUES -->
+            <section class="charts-grid" id="quality-section">
+                <article class="panel quality-panel">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker">DATA HEALTH</span>
+                            <h2>Quality score</h2>
+                        </div>
+                        <span class="chart-menu">✧</span>
+                    </div>
+
+                    <div class="quality-content">
+                        <div class="score-ring" id="score-ring">
+                            <div class="score-ring-inner">
+                                <span class="score-number" id="quality-value">—</span>
+                                <span class="score-out-of">OUT OF 100</span>
+                            </div>
+                        </div>
+                        <div class="quality-description">
+                            <span class="quality-status" id="quality-status">Awaiting dataset</span>
+                            <p id="quality-recommendation">
+                                Upload a dataset to discover its data quality.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="quality-legend">
+                        <span><i class="legend-dot legend-good"></i> Excellent: 90+</span>
+                        <span><i class="legend-dot legend-medium"></i> Good: 75+</span>
+                        <span><i class="legend-dot legend-low"></i> Needs work: below 75</span>
+                    </div>
+                </article>
+
+                <article class="panel missing-panel">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-kicker">DATA COMPLETENESS</span>
+                            <h2>Missing values</h2>
+                        </div>
+                        <span class="chart-menu">↗</span>
+                    </div>
+
+                    <div id="missing-chart" class="missing-chart">
+                        <div class="empty-state">
+                            <span>▥</span>
+                            <p>Your missing-value analysis will appear here.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- COLUMN INFORMATION -->
+            <section class="panel column-panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">KNOW YOUR DATA</span>
+                        <h2>Column intelligence</h2>
+                    </div>
+                    <span class="file-support" id="column-count-label">0 columns</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Column name</th>
+                                <th>Data type</th>
+                                <th>Category</th>
+                                <th>Missing</th>
+                                <th>Completeness</th>
+                            </tr>
+                        </thead>
+                        <tbody id="columns-table">
+                            <tr>
+                                <td colspan="5" class="table-empty">
+                                    Upload a dataset to explore its columns.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- NUMERIC SUMMARY -->
+            <section class="panel summary-panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">STATISTICAL DISCOVERY</span>
+                        <h2>Numeric summaries</h2>
+                    </div>
+                    <span class="chart-menu">∑</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Column</th>
+                                <th>Mean</th>
+                                <th>Std. dev.</th>
+                                <th>Minimum</th>
+                                <th>Median</th>
+                                <th>Maximum</th>
+                            </tr>
+                        </thead>
+                        <tbody id="numeric-table">
+                            <tr>
+                                <td colspan="6" class="table-empty">
+                                    Numeric statistics will appear after analysis.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- CATEGORICAL INSIGHTS -->
+            <section class="panel categorical-panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">PATTERN RECOGNITION</span>
+                        <h2>Categorical insights</h2>
+                    </div>
+                </div>
+                <div class="categorical-grid" id="categorical-grid">
+                    <div class="empty-state">
+                        <span>✧</span>
+                        <p>Discover the most common values in your categorical columns.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DATA PREVIEW -->
+            <section class="panel preview-panel" id="preview-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">INSPECT YOUR RECORDS</span>
+                        <h2>Dataset explorer</h2>
+                    </div>
+                    <span class="file-support" id="preview-count">First 10 records</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead id="preview-head">
+                            <tr><th>Preview</th></tr>
+                        </thead>
+                        <tbody id="preview-body">
+                            <tr>
+                                <td class="table-empty">
+                                    Your dataset preview will appear here.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="footer-brand"><span>✦</span> InsightForge AI</div>
+                <p>Transform data into discoveries.</p>
+                <span>BUILT FOR DATA-DRIVEN THINKING</span>
+            </footer>
+
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+# Database Design
+
+## Users
+Stores user account information.
+
+Fields:
+- user_id
+- name
+- email
+- password_hash
+- created_at
+
+---
+
+## Projects
+Stores user analysis projects.
+
+Fields:
+- project_id
+- user_id
+- project_name
+- dataset_name
+- status
+- created_at
+
+---
+
+## Dataset Metadata
+Stores information about uploaded datasets.
+
+Fields:
+- dataset_id
+- project_id
+- rows
+- columns
+- missing_values
+- duplicates
+- outliers
+- quality_score
+
+---
+
+## ML Results
+Stores machine learning results.
+
+Fields:
+- model_id
+- project_id
+- best_model
+- accuracy
+- precision
+- recall
+- f1_score
+
+---
+
+## AI Insights
+Stores generated insights and recommendations.
+
+Fields:
+- insight_id
+- project_id
+- summary
+- recommendations
+- generated_at
+
+---
+
+## Chat History
+Stores conversations between the user and InsightForge AI.
+
+Fields:
+- chat_id
+- project_id
+- question
+- answer
+- timestamp
+
+---
+
+## Reports
+Stores generated PDF reports.
+
+Fields:
+- report_id
+- project_id
+- report_path
+- generated_at
