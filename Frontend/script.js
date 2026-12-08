@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000/upload";
+const API_URL = "https://insightforge-ai-d7d5.onrender.com/upload";
 
 const fileInput = document.getElementById("file-input");
 const chooseFileBtn = document.getElementById("choose-file-btn");
